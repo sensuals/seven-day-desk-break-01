@@ -1,14 +1,14 @@
 import os
 
-ENTRY = """7-day plan, no equipment. Move slowly, never force; stop on pain, tingling, numbness, dizziness. Each day under 5 min.
-Daily: sit tall, feet flat, shoulders down 10s; chin tuck (chin straight back) 4x5s; eyes: far 6m 20s, blink 10x 20s; breathe in 4s out 6s x4.
-Mon 10:30 Stiff neck: ear-to-shoulder 20s/side; head turns 3x5s/side; shoulder rolls 10x; shrugs 6x.
-Tue 13:10 after lunch, shoulders: chest opener 20s x2; blade squeeze 8x5s; arm across chest 20s/side; reach up 3x10s.
-Wed 15:00 Mouse wrists: wrist stretch up/down 20s/hand; wrist circles 8x; finger spreads 10x; jaw loose 20s.
-Thu 11:00 Stiff back: cat-cow, round-arch 6x; twist 20s/side; side bend 15s/side; reach up 2x10s.
-Fri 10:30 Stiff legs, stand, hold desk: step back, hip stretch 30s/side; heel raises 12x; ankle circles 8x.
-Sat 11:00 Slouch: blade squeeze 10x5s; chest opener 20s x2; twist 15s/side; screen eye-level.
-Sun 16:30 Reset: palms on eyes, no press 30s; ear-to-shoulder 15s/side; chest opener 5x5s; twist 15s/side."""
+ENTRY = """7-day desk-break plan, no equipment, 4 min/day. Move slowly, never force; stop on pain, tingling, numbness, dizziness.
+Daily: 1) stretch below. 2) Eyes: look 6m away 20s, blink 10x. 3) Sit tall, feet flat; chin straight back, hold 5s x4. 4) Breathe in through nose 4s, out through mouth 6s x5.
+Day 1 10:30 Neck: tilt ear to shoulder 20s/side x2; turn head 5s/side x3; roll shoulders back 10x.
+Day 2 13:10 after lunch: squeeze shoulder blades 5s x10; clasp hands behind back, open chest 20s x3.
+Day 3 15:00 Wrists: palm up, pull fingers back 20s/hand x2; fingers wide 10x; let jaw drop loose 30s.
+Day 4 11:00 Back: seated, round then arch back x6; twist 20s/side; lean to each side 20s/side.
+Day 5 10:30 Legs, stand, hold desk: step foot back, calf stretch 30s/side; rise on toes 12x; march 30s.
+Day 6 11:00: squeeze shoulder blades 5s x12; cross arms, round shoulders 15s x3; raise screen to eye level.
+Day 7 16:30: palms on closed eyes, no press, 30s; ear to shoulder 20s/side; twist 15s/side."""
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
